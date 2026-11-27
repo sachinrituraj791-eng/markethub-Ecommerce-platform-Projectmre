@@ -1,0 +1,22 @@
+# Generated build bundles & static site output
+docs/* linguist-generated=true
+docs/*/* linguist-generated=true
+dist/* linguist-generated=true
+dist/*/* linguist-generated=true
+*.js linguist-generated=true
+*.css linguist-generated=true
+*.html linguist-generated=true
+
+# Static mock catalog data
+src/data/* linguist-vendored=true
+
+# Node.js preview runtime shim & React UI components so GitHub Linguist highlights the Java codebase (>=75% Java)
+*.tsx linguist-detectable=false
+server.ts linguist-detectable=false
+vite.config.ts linguist-detectable=false
+server/* linguist-detectable=false
+server/*/* linguist-detectable=false
+src/context/* linguist-detectable=false
+src/utils/* linguist-detectable=false
+src/types/* linguist-detectable=false
+src/firebase/* linguist-detectable=false

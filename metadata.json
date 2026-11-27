@@ -1,0 +1,7 @@
+{
+  "name": "MarketHub - Multi-Vendor E-Commerce Platform",
+  "description": "A comprehensive multi-vendor e-commerce marketplace featuring buyer storefronts, seller inventory & order management, and administrative governance with real-time tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
