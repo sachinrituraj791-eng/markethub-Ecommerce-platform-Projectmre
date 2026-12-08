@@ -1,4 +1,5 @@
 # 🛒 MarketHub — Multi-Vendor E-Commerce Platform
+Live Deployment URL: https://sachinrituraj791-eng.github.io/markethub-Ecommerce-platform-Projectmre/
 
 > **An Enterprise-Grade Multi-Vendor E-Commerce Platform powered by Java Servlet Architecture, JDBC Relational Database Engine, Recharts Visual Dashboard, Gemini AI Assistant, and React 19.**
 
@@ -34,7 +35,6 @@
 8. [Demo Credentials & Personas](#-demo-credentials--personas)
 9. [Getting Started & Local Execution](#-getting-started--local-execution)
 10. [Evaluator & Hackathon Guide](#-evaluator--hackathon-guide)
-
 ---
 
 ## 🌟 Project Overview
